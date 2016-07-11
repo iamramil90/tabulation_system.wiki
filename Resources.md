@@ -1,0 +1,1 @@
+http://pageantanswers.com/beauty-pageant-judging-criteria-scoring-systems/
